@@ -1,0 +1,4 @@
+measure,value,unit,provenance
+users change,54.21581476627346,percent,Direct arithmetic or count; independent arithmetic check (not R output)
+merchants change,62.446563630384745,percent,Direct arithmetic or count; independent arithmetic check (not R output)
+H1 2026 implied transaction value,47864.541832669325,IDR,Direct arithmetic or count; independent arithmetic check (not R output)

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this repository when using its research materials or analytical
+  code.
+title: Digital Payment Adoption and Financial Inclusion in Indonesia
+authors:
+- given-names: Azka
+  family-names: Maulana
+version: 0.3.1
+type: software
